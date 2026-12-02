@@ -11,7 +11,6 @@
   },
   "scripts": {
     "build": "tsup src/bin/lecture.ts src/bin/memory-guard.ts --format esm --clean",
-    "build:site": "node site/scripts/build.mjs",
     "build:bundle": "tsup --config tsup.bundle.config.ts",
     "package:skill": "pnpm build:bundle && node scripts/package-skill.mjs",
     "test": "vitest run",
