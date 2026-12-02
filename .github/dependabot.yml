@@ -8,13 +8,6 @@ updates:
     groups:
       npm:
         patterns: ["*"]
-  - package-ecosystem: bundler
-    directory: /site
-    schedule:
-      interval: monthly
-    groups:
-      bundler:
-        patterns: ["*"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
