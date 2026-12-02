@@ -4,8 +4,8 @@
 #
 # 1. Rewrites links that point outside /docs (repo files that don't ship in
 #    the site build: author.md, AGENTS.md, src/**, onboarding.md, LICENSE…)
-#    to their GitHub URLs. Links between docs pages stay relative — Jekyll's
-#    relative-links plugin converts those to the rendered pages.
+#    to their GitHub URLs. Links between docs pages stay relative — the site
+#    build turns those into the rendered HTML pages.
 # 2. Prepends front matter (per-page description + EN↔FR alternate for
 #    hreflang) so the SEO tags aren't the site-wide defaults. Injected at
 #    build time to keep the repo's markdown clean.

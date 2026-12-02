@@ -1,6 +1,6 @@
-# feezify — GitHub Pages site
-# Built by .github/workflows/pages.yml which copies /docs into this folder
-# before running Jekyll, so the documentation ships inside the site build.
+# feezify — static site config, read by site/scripts/build.mjs.
+# The Pages workflow builds this folder (and the repo /docs) into site/_site.
+# There is no Jekyll step; the published artifact is the final HTML.
 
 title: feezify
 tagline: A training copilot, gone AI-native
@@ -17,39 +17,3 @@ github_url: https://github.com/jn-prod/feezify
 author_url: https://www.nicolasjouanno.com
 # Shared design system, served centrally.
 design_css: https://design.nicolasjouanno.com/design-system.css
-
-markdown: kramdown
-kramdown:
-  input: GFM
-
-plugins:
-  - jekyll-relative-links
-  - jekyll-titles-from-headings
-  - jekyll-sitemap
-  - jekyll-seo-tag
-
-relative_links:
-  enabled: true
-  collections: false
-
-titles_from_headings:
-  enabled: true
-  strip_title: true
-
-defaults:
-  - scope:
-      path: "docs"
-    values:
-      layout: docs
-      lang: en
-  - scope:
-      path: "docs/fr"
-    values:
-      layout: docs
-      lang: fr
-
-exclude:
-  - Gemfile
-  - Gemfile.lock
-  - vendor
-  - README.md
