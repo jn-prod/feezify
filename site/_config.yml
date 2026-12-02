@@ -15,8 +15,8 @@ lang: en
 repository: jn-prod/feezify
 github_url: https://github.com/jn-prod/feezify
 author_url: https://www.nicolasjouanno.com
-# Design system: copy of the nicolasjouanno.com stylesheet (site/_includes/design-head.html).
-design_css: /assets/css/nj.css
+# Shared design system, served centrally.
+design_css: https://design.nicolasjouanno.com/design-system.css
 
 markdown: kramdown
 kramdown:
